@@ -1,13 +1,10 @@
 # Yejun Jung
-You can call me **Jun** (pronounced **June**) or James.
+
+I am pursuing a B.S. in Information & Computer Engineering at Pusan National University. I started in March 2021 and expect to graduate in February 2027.
+
+Since July 2025, I have been an undergraduate researcher at the [Visual Intelligence and Perception Lab (VIPLab)](https://pnu-viplab.github.io/), working with [Prof. Jinsun Park](https://pnu-viplab.github.io/team/). I have also been a research intern at the [AI Imaging Lab](https://aii.korea.ac.kr/index.html) at Korea University since August 2026.
 
 Please feel free to contact me if you have any questions.
-
-## Education
-
-**Pusan National University**  
-B.S. in Information & Computer Engineering  
-Mar. 2021 – Feb. 2027 (Expected)
 
 ## Research Interests
 - Multimodal Generative Models
@@ -42,13 +39,6 @@ Minjung Gong, **Yejun Jung**, Dongyun Kim, Jinsun Park<sup>†</sup>
 **Yejun Jung***, Dongyun Kim*, Jinsun Park<sup>†</sup>  
 <sub>* Equal contribution</sub>
 <sub>† Corresponding author</sub>
-
-## Research Experience
-
-**Research Intern** — AI Imaging Lab, Korea University. Aug. 2026 – Present
-
-**Undergraduate Researcher** — Visual Intelligence and Perceptron Lab, Pusan National University. Jul. 2025 – Present
-
 
 ## Awards and Honors
 

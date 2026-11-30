@@ -52,4 +52,3 @@ Minjung Gong, **Yejun Jung**, Dongyun Kim, Jinsun Park<sup>†</sup>
 ## Contact
 
 - **Email:** [yejun2@pusan.ac.kr](mailto:yejun2@pusan.ac.kr)
-- [Personal Page](https://yejun2.github.io/)
